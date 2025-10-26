@@ -1,0 +1,160 @@
+{
+  "profile": {
+    "name": "Kavindu Premachandra",
+    "image": [
+      { "black": "./images/profile-black.png" },
+      { "white": "./images/profile-white.png" },
+      { "red": "./images/profile-red.png" },
+      { "blue": "./images/profile-blue.png" },
+      { "green": "./images/profile-green.png" },
+      { "yellow": "./images/profile-yellow.png" },
+      { "purple": "./images/profile-purple.png" }
+    ],
+    "bio": "Developer who has a passion on problem solving especially using programming skills."
+  },
+  "interests": [
+    { "name": "Programming" },
+    { "name": "System Design" },
+    { "name": "Tech Podcasts" },
+    { "name": "Open Source software" },
+    { "name": "Linux" },
+    { "name": "DevOps Practices" },
+    { "name": "Cloud Computing" },
+    { "name": "Machine Learning" },
+    { "name": "Cyber Security" },
+    { "name": "Competitive Coding" },
+    { "name": "UX/UI Design" }
+  ],
+  "experience": [
+    {
+      "id": "intern",
+      "company": "Scienter Technologies (Pte) Ltd",
+      "role": "Full-stack Developer Intern",
+      "period": "2024 July - 2024 December",
+      "points": [
+        "Contributed to their e-Financials systems (Mainly to their Trial calculation module)",
+        "Got hands on experience of developing frontends with Angular.",
+        "Developed API projects using .Net technologies with C#.",
+        "Got strong experience on optimizing database queries to get better performance using Transact-SQL (T-SQL) knowledge.",
+        "Experience in deploying web applications using Microsoft Internet Information Services (IIS).",
+        "Collaborating projects using Microsoft Team Foundation Server (TFS).",
+        "Got hands on experience about agile development methodologies."
+      ]
+    }
+  ],
+  "skills": {
+    "languages_frameworks": [
+      { "name": "HTML5", "icon": "./images/icons/html.png" },
+      { "name": "CSS3", "icon": "./images/icons/css.png" },
+      { "name": "Bootstrap", "icon": "./images/icons/bootstrap.png" },
+      { "name": "JavaScript", "icon": "./images/icons/javascript.png" },
+      { "name": "TypeScript", "icon": "./images/icons/typescript.png" },
+      { "name": "Angular", "icon": "./images/icons/angular.png" },
+      { "name": "Blazor", "icon": "./images/icons/blazor.png" },
+      { "name": "React", "icon": "./images/icons/react.png" },
+      { "name": "Vite", "icon": "./images/icons/vite.png" }
+    ],
+    "backend_databases": [
+      { "name": "C#", "icon": "./images/icons/c-sharp.png" },
+      { "name": ".NET", "icon": "./images/icons/dotnet.png" },
+      { "name": "Java", "icon": "./images/icons/java.png" },
+      { "name": "PHP", "icon": "./images/icons/php.png" },      
+      { "name": "SQL", "icon": "./images/icons/sql.png" },
+      { "name": "PostgreSQL", "icon": "./images/icons/postgresql.png" },
+      { "name": "MS SQL Server", "icon": "./images/icons/sql-server.png" },
+      { "name": "MongoDB", "icon": "./images/icons/mongodb.png" }
+    ],
+    "tools_platforms": [
+      { "name": "Git", "icon": "./images/icons/git.png" },
+      { "name": "GitHub", "icon": "./images/icons/github.png" },
+      { "name": "Linux", "icon": "./images/icons/linux.png" },
+      { "name": "Docker", "icon": "./images/icons/docker.png" },
+      { "name": "Postman", "icon": "./images/icons/postman.png" },
+      { "name": "Nginx", "icon": "./images/icons/nginx.png" },
+      { "name": "AWS", "icon": "./images/icons/aws.png" }
+      
+    ]
+  },
+  "education": [
+    {
+      "level": "Bachelor's Degree",
+      "details": "B.S. in Information technology",
+      "institution": "General Sir John Kotelawala Defence University",
+      "year": "2021-2024"
+    },
+    {
+      "level": "School",
+      "details": "GCE A/L and O/L Levels",
+      "institution": "Richmond College",
+      "year": "2005-2019"
+    },
+    {
+      "level": "Professional Certificate",
+      "details": "CCNAv7: Introduction to Networks",
+      "institution": "Cisco Networking Academy",
+      "year": "2022"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Train booking system",
+      "description": "A scalable RESTful API for an e-commerce site using Node.js, Express, and MongoDB.",
+      "image": "./images/train.png",
+      "link": "https://github.com/GitKavindu/Trainbooking-Frontend"
+    },
+    {
+      "title": "Supermarket management system",
+      "description": "A full-stack chat app featuring WebSockets, React for the frontend, and user authentication.",
+      "image": "./images/supermarket.png",
+      "link": "https://github.com/GitKavindu/Supermarket"
+    },
+    {
+      "title": "T-Shirt Selling Website",
+      "description": "T-shirt selling e-commerce project",
+      "image": "./images/t-shirt.png",
+      "link": "https://github.com/GitKavindu/Tshirt"
+    },
+    {
+      "title": "Jumping bot game",
+      "description": "A 2D game involving a bot dodging arrows",
+      "image": "./images/jumping-bot.png",
+      "link": "https://github.com/GitKavindu/Jumping-Bot"
+    }
+  ],
+  "portfolio": [
+    { "name": "X", "url": "https://x.com/KavinduH32185", "icon": "./images/icons/x.png" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/kavindu-harshana-premachandra/", "icon": "./images/icons/linkedin.png" },
+    { "name": "GitHub", "url": "https://github.com/Gitkavindu", "icon": "./images/icons/github.png" },
+    {
+      "name": "Stack Overflow",
+      "url": "https://stackoverflow.com/users/29591287/kavindu-harshana?tab=profile",
+      "icon": "./images/icons/stackoverflow.png"
+    }
+  ],
+  "details": [
+    { "type": "Age", "value": "26 years" },
+    {
+      "type": "Email",
+      "value": "thnb@gmail.com",
+      "url": "mailto:thnb@gmail.com"
+    },
+    {
+      "type": "Phone",
+      "value": "+94 (76) 123-4567",
+      "url": "tel:+94761234567"
+    },
+    {
+      "type": "Location",
+      "value": "Galle, Sri Lanka",
+      "icon": "./images/icons/location.png"
+    },
+    { "type": "Website", "value": "thnb.dev", "url": "#" },
+    { "type": "Availability", "value": "Open to work" }
+  ],
+  "soft_skills": [
+    { "name": "Teamwork" },
+    { "name": "Leadership" },
+    { "name": "Communication" },
+    { "name": "Time management" }
+  ]
+}

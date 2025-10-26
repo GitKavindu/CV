@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ================= Theme Settings Button ================= -->
+     <div id="settings-trigger" class="settings-trigger">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+            </path>
+        </svg>
+     </div>
+
+    <!-- ================= Theme Settings Panel ================= -->
+     <div id="settings-panel" class="settings-panel">
+        <h3>Choose theme</h3>
+        <p>Select your favorite accent color</p>
+        <div id="color-swatches" class="color-swatches"></div>
+
+     </div>
+     <div id="overlay" class="overlay"></div>
+
+    <!-- ================= Main Portfolio Container ================= -->
+     <div class="container">
+        <div class="bento-grid">
+            <!-- Profile Section -->
+            <section class="card card-profile" id="profile"></section>
+
+            <!-- Interests Section -->
+            <section class="card card-interests" id="interests"></section>
+
+            <!-- Experience Sections -->
+             <section class="card card-experience" id="experience"><h1>Experience</h1></section>
+    
+
+            <!-- Skills Sections -->
+            <div class="card-group">
+                <section class="card card-tools" id="design-tools"></section>
+
+                <section class="card card-tools" id="editing-tools"></section>
+
+                <section class="card card-languages" id="languages"></section>
+            </div>
+
+            <!-- Education Section -->
+            <section class="card card-education" id="education"></section>
+
+            <!-- Projects Section -->
+            <section class="card card-projects" id="projects"></section>
+
+            <!-- Portfolio Links Section -->
+             <section class="card card-portfolio" id="portfolio"></section>
+
+            <!-- Details Section (Age, Email, Phone, etc.) -->
+            <!-- <section class="card card-details" id="details"></section> -->
+
+            <!-- Soft Skills -->
+            <section class="card card-soft-skills" id="soft-skills"></section>
+        </div>
+     </div>
+
+    
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,586 @@
+/* ==========================================================
+   1. ROOT VARIABLES & DEFAULT THEME
+   - Define global color variables
+   - Default theme is "Black"
+   ========================================================== */
+:root{
+   --bg-color: #121212;
+   --card-color:#1E1E1E;
+   --text-primary:#f5f5f5;
+   --text-secondary:#a8a8a8;
+   --accent-color:#ffffff;
+   --border-radius:25px;
+   --padding: 24px;
+
+}
+
+/* ==========================================================
+   2. THEME VARIANTS
+   - Different accent colors (Apple-inspired palette)
+   ========================================================== */
+body[data-theme="white"]{
+   --bg-color: #121212;
+   --card-color:#1E1E1E;
+   --text-primary:#f5f5f5;
+   --text-secondary:#a8a8a8;
+   --accent-color:#ffffff;
+}
+
+body[data-theme="red"]{
+   --accent-color:#ff453a;
+}
+
+body[data-theme="blue"]{
+   --accent-color:#0a84ff;
+}
+
+body[data-theme="green"]{
+   --accent-color:#38d158;
+}
+
+body[data-theme="yellow"]{
+   --accent-color:#ffd60a;
+}
+
+body[data-theme="purple"]{
+   --accent-color:#bf5af2;
+}
+
+/* ==========================================================
+   3. GLOBAL RESETS & BASE STYLES
+   ========================================================== */
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+/* ================= Body ================= */
+body{
+   background-color: var(--bg-color);
+   color: var(--text-primary);
+   font-family: "Inter" , sans-serif;
+   padding: 16px;
+   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a{
+   color:inherit;
+   text-decoration: none;
+   transition: opacity 0.2 ease;
+}
+
+a:hover{
+   opacity: 0.8;
+}
+
+.container{
+   width: 100%;
+   max-width: 1100px;
+   margin: 0 auto;
+
+}
+
+/* ==========================================================
+   4. THEME SETTINGS PANEL & TRIGGER
+   ========================================================== */
+.settings-trigger{
+   position: fixed;
+   top:30 px;
+   left: 30px;
+   width: 50px;
+   height: 50px;
+   background-color: var(--card-color);
+   border-radius: 25%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+   z-index: 1001;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+   transition: background-color 0.3s ease;
+}
+
+.settings-trigger svg {
+    color: var(--text-secondary);
+    transition: transform 0.3s ease;
+}
+
+.settings-trigger:hover svg{
+   transform: rotate(90deg);
+}
+
+.settings-panel{
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 280px;
+   height: 100%;
+   background-color: var(--card-color);
+   padding: 60px 20px 20px;
+   z-index: 1002;
+   transform: translateX(-100%);
+   transition: transform 0.3 ease-in-out;
+
+}
+
+.settings-panel.open{
+   transform: translateX(0);
+}
+
+.settings-panel h3{
+   color: var(--accent-color);
+   margin-bottom: 0px;
+}
+
+.settings-panel p{
+   color: var(--text-secondary);
+   font-size: 0.9rem;
+   margin-bottom: 24px;
+}
+
+.color-swatches{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 15px;
+
+}
+
+.swatch{
+   width: 40px;
+   height: 40px;
+   border-radius: 50%;
+   cursor: pointer;
+   border: 3px solid transparent;
+   transition: border-color 0.2s ease;
+}
+
+.swatch.active{
+   border-color: var(--accent-color);
+   
+}
+
+.overlay{
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.5);
+   z-index: 1000;
+   opacity: 0;
+   visibility: hidden;
+   transition: opacity 0.3s ease, visibility 0.3s ease;
+
+}
+
+.overlay.active{
+   opacity: 1;
+   visibility: visible;
+}
+/* ==========================================================
+   5. CARD BASE STYLING
+   ========================================================== */
+.card{
+   background-color: var(--card-color);
+   border-radius: var(--border-radius);
+   padding: var(--padding);
+   width: 100%;
+   transition: background-color 0.3s ease;
+
+}
+
+h2{
+   font-size: 1rem;
+   color: var(--accent-color);
+   margin-bottom: 16px;
+   font-weight: 500;
+
+}
+
+h3{
+   font-size: 1.25rem;
+   color: var(--text-primary);
+   margin-bottom: 4px;
+   font-weight: 600;
+
+}
+
+.card-profile h1{
+   color: var(--accent-color);
+
+}
+
+.project-item h3{
+   color: var(--accent-color);
+
+}
+
+/* ==========================================================
+   6. GRID LAYOUT (BENTO STYLE)
+   ========================================================== */
+.bento-grid{
+   display: grid;
+   gap:16px;
+
+}
+
+.card-profile{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   text-align: center;
+   gap: 20px;
+    
+}
+
+.profile-img{
+   width: 168px;
+   height: 100%;
+   border-radius: 10%;
+   object-fit: cover;
+
+}
+
+.card-profile h1{
+   font-size: 1.75rem;
+   margin-bottom: 8px;
+
+}
+
+.card-profile p{
+   color: var(--text-secondary);
+   line-height: 1.6;
+}
+
+/* ==========================================================
+   7. INTERESTS, TAGS & ICONS
+   ========================================================== */
+.tags-container, .icons-container, .portfolio-links,.details-items{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 12px;
+
+}
+
+.tag,.icon-link{
+   background-color: var(--bg-color);
+   padding: 8px 16px;
+   border-radius: 10px;
+   font-size: 0.9rem;
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   transition: background-color 0.3 ease;
+}
+
+.icon-img{
+   width: 24px;
+   height:24px;
+
+}
+
+/* ==========================================================
+   8. EXPERIENCE SECTION
+   ========================================================== */
+.card-experience h1{
+   color: var(--accent-color);
+   text-align: center;
+}
+.card-experience h4{
+   color: var(--text-secondary);
+   margin-bottom: 22px;
+   font-weight: 500;
+
+}
+
+.experience-header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 4px;
+
+}
+
+.experience-header span{
+   color: var(--text-secondary);
+   font-size: 0.9rem;
+
+}
+
+.card-experience ul{
+   list-style-position: inside;
+   color: var(--text-secondary);
+   padding-left: 4px;
+
+}
+
+.card-experience ul li{
+   margin-bottom: 8px;
+   line-height: 1.5;
+}
+
+
+/* ==========================================================
+   9. EDUCATION SECTION
+   ========================================================== */
+.education-item{
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   padding-bottom: 12px;
+   margin-bottom: 12px;
+   border-bottom: 1px solid #333;
+   
+}
+
+.education-item:last-child{
+
+   padding-bottom:0;
+   margin-bottom: 0;
+   border-bottom: none;
+   
+}
+
+.education-info h3{
+   font-size: 1.1rem;
+   margin-bottom: 2px;
+
+}
+
+.education-info p{
+   color: var(--text-secondary);
+   font-size: 0.9rem;
+   padding: 0.3rem 0;
+}
+
+.education-item .year{
+   color: var(--text-secondary);
+   font-size: 0.9rem;
+   white-space: nowrap;
+   margin-left: 16px;
+}
+
+.card-group{
+   display: grid;
+   gap: 16px;
+
+}
+/* ==========================================================
+   10. PROJECTS SECTION
+   ========================================================== */
+.project-list{
+   display: grid;
+   gap: 16px;
+
+}
+
+.project-item{
+   background-color: var(--bg-color);
+   border-radius: 10px;
+   padding: 16px;
+   display: flex;
+   gap:16px;
+   align-items: center;
+   margin-bottom: 3px;
+
+}
+
+.project-item img{
+   width: 70px;
+   height: 70px;
+   object-fit: cover;
+   border-radius: 8px;
+   flex-shrink: 0;
+}
+
+.project-info{
+   flex-grow: 1;
+
+}
+
+.project-info h3{
+   font-size: 1rem;
+   margin-bottom: 4px;
+
+}
+
+.project-info p{
+   font-size: 0.05rem;
+   color: var(--text-secondary);
+   line-height: 1.4;
+   margin-bottom: 8px;
+}
+
+.project-view-link{
+   background-color: var(--accent-color);
+   color: var(--bg-color);
+   padding: 8px 24px;
+   border-radius: 8px;
+   font-size: 0.9rem;
+   font-weight: 600;
+   white-space: nowrap;
+   transition: opacity 0.2s ease ;
+   flex-shrink: 0;
+
+}
+
+.project-view-link:hover{
+   opacity: 0.9;
+
+}
+
+
+/* ==========================================================
+   11. TOOLTIP STYLING (Used in Skills Section)
+   ========================================================== */
+.tooltip-container{
+   position: relative;
+   display: inline-block;
+
+}
+
+.tooltip-text{
+   position: absolute;
+   top: -40px;
+   left: 10px;
+   transform: translateX(-50%) scale(0);
+   background-color: var(--card-color);
+   color: var(--text-primary);
+   padding: 0.4rem 0.8rem;
+   border-radius: 8px;
+   font-size: 0.8rem;
+   font-weight: 500;
+   white-space: nowrap;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+   opacity: 0;
+   pointer-events: none;
+   transition: all 0.2s ease;
+   z-index: 10;
+   border: 1px solid var(--accent-color);
+
+}
+
+.tooltip-text::before{
+   content: "";
+   position: absolute;
+   bottom: -5px;
+   left:50%;
+   transform: translateX(-50%) rotate(45deg);
+   width: 8px;
+   height: 8px;
+   background: var(--card-color);
+   border: 1px solid var(--accent-color);
+   border-top: none;
+   border-left: none;
+   
+}
+
+.tooltip-container:hover .tooltip-text{
+   opacity: 1;
+   transform: translateX(-50%) translateY(-6px) scale(1);
+   
+}
+
+
+/* ==========================================================
+   12. RESPONSIVE DESIGN
+   ========================================================== */
+/* Tablet Layout */
+@media(min-width:768px){
+   .bento-grid{
+      grid-template-columns: repeat(2, 1fr);
+
+   }
+
+   .card-group{
+      display: block;
+
+   }
+
+   .card-group .card{
+      margin-bottom: 16px;
+   }
+
+   .card-group .card:last-child{
+      margin-bottom: 0;
+   }
+
+   .card-profile, .card-portfolio , .card-details{
+      grid-column: span 2 ;
+   }
+
+   .card-education{
+      grid-column: 0 / 3;
+      grid-row: auto;
+
+   }
+
+   .card-projects{
+      grid-column: 2/3;
+      grid-row: auto;
+
+   }
+}
+
+/* Large Desktop Layout (True Bento Grid) */
+@media (min-width:1024px) {
+   .bento-grid{
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto;
+
+   }
+
+   .card-profile{
+      grid-area: 1 / 1 /2 /3;
+      flex-direction: row;
+      text-align: left;
+      align-items: center;
+
+   }
+
+   .card-interests{
+      grid-area: 1 / 3/ 2 /5;
+
+   }
+
+   #experience{
+      grid-area:  2/1/3/5;
+
+   }
+   
+   #experience-meetzed{
+       grid-area:  2 /2 /3 /3;
+
+   }
+
+   .card-group{
+       grid-area:  3 /2 /4 /3;
+   }
+
+   .card-education{
+        grid-area:  3 /1 /4 /2;
+   }
+
+   .card-projects{
+      grid-area:  3 /3 /4 /5;
+   }
+
+   .card-portfolio{
+      grid-area:  4 /1 /5 /3;
+      
+   }
+
+   .card-details{
+      grid-area: 4/3/5/5;
+      
+   }
+
+   .card-soft-skills{
+      grid-area: 4/3/5/5;
+   }
+
+   #languages{
+      grid-area: 4/3/5/5;
+   }
+}
